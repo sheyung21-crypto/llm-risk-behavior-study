@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "請引用本檔所列作者、題名、版本及使用的 Git commit；本套件不表示論文已獲錄用。"
-title: "問卷條件化大型語言模型能否重建個體風險排序？排序對應、尺度偏差與測量穩定性"
+message: "引用本研究的分析程式或彙總結果時，請註明所用版本。"
+title: "大型語言模型能否根據問卷回答模擬個人的風險選擇？來自金錢誘因實驗的證據"
 type: software
-version: "2026-10-13-model-answers"
+version: "2.0.0"
 url: "https://github.com/sheyung21-crypto/llm-risk-behavior-study"
 repository-code: "https://github.com/sheyung21-crypto/llm-risk-behavior-study"
-date-released: "2026-10-13"
+date-released: "2026-12-14"
 authors:
   - family-names: "Yang"
     given-names: "Shih-Yung"
     affiliation: "天主教輔仁大學金融與國際企業學系"
-abstract: "本套件提供研究方法、凍結彙總結果、論文圖表、移除原始識別與逐人連結的結構化模型回答，以及公開層重現工具。作者中文姓名：楊世永。未指定開放再利用授權。"
+abstract: "本研究檢驗大型語言模型能否根據受試者的風險問卷回答，模擬其在金錢誘因實驗中的彩券選擇。研究使用德國波昂大學學生的問卷與實驗配對資料，分別將不同範圍的問卷回答提供給模型，並將模擬結果與直接使用問卷回答的預測比較。結果顯示，在本研究所採用的模型與設定下，部分模型能進一步區分一般風險意願自評相同的受試者，但提供較完整的問卷，並不一定能降低個人預測誤差。金融投資風險意願較高的受試者，在實驗中較願意選擇彩券，模型所反映的差距則較大。線性校準降低了模型的預測誤差，但在一般風險意願自評之外加入模型分數，對個人選擇的預測改善有限。"

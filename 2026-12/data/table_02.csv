@@ -1,0 +1,9 @@
+項目,Terra,Sol,Gemini
+廠商與模型,OpenAI gpt-5.6-terra,OpenAI gpt-6.2-sol,Google gemini-3.5-flash-lite
+介面,Codex命令列介面，ChatGPT帳號登入,同左,Gemini API（v1beta generateContent），免費方案
+推理設定,medium,medium,thinkingLevel＝minimal
+溫度與抽樣,平台管理，研究者無法設定,同左,平台預設值，未另行設定
+輸出格式,依指定JSON結構回傳21列選擇,同左,"JSON回應模式，輸出上限2,048 tokens"
+資訊條件,C1、C2、C3；只提供R3；36題；不提供問卷；30人在C1共五次,C1；只提供R3,C1
+執行日期（2026年，臺北時間）,C1至C3及30人重複生成為9月5日至8日。另三項對照為12月12日,12月12日,12月7日至8日
+可計分的C1選擇表,684／684,684／684,684／684

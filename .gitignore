@@ -11,3 +11,5 @@ runtime/
 private/
 restricted/
 
+scores.csv
+estimates.json

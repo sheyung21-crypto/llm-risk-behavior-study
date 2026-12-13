@@ -1,13 +1,7 @@
-# 作者與引用
+# 引用方式
 
-唯一作者：楊世永（Yang Shih-Yung）。
-機構：天主教輔仁大學金融與國際企業學系。
-未提供 ORCID；未指定通訊電子郵件，不另行推測或填入。
+楊世永（2026），〈大型語言模型能否根據問卷回答模擬個人的風險選擇？來自金錢誘因實驗的證據〉，研究資料與分析程式，第2.0.0版。[GitHub](https://github.com/sheyung21-crypto/llm-risk-behavior-study)。
 
-研究題名：問卷條件化大型語言模型能否重建個體風險排序？排序對應、尺度偏差與測量穩定性
+Yang, Shih-Yung (2026). *Can Large Language Models Simulate Individual Risk Choices from Questionnaire Responses? Evidence from an Incentivized Experiment*. Research materials and analysis code, version 2.0.0. [GitHub](https://github.com/sheyung21-crypto/llm-risk-behavior-study).
 
-英文題名：Can Questionnaire-Conditioned Large Language Models Recover Individual Risk Rankings? Rank Correspondence, Scale Bias, and Measurement Stability
-
-套件版本：2026-10-13-model-answers，2026-10-13 公開。機器可讀引用見 CITATION.cff；[GitHub 儲存庫](https://github.com/sheyung21-crypto/llm-risk-behavior-study)。引用時另註明使用的 commit SHA，以固定對應版本。尚無 DOI，不填占位識別碼。本檔與 CFF 描述研究套件，不宣稱論文已刊登或錄用。
-
-參考文獻中的原研究作者不是本研究作者。指導教師不列共同作者；若投稿格式要求，可另以指導老師／Advisor 欄位呈現。
+引用[2026年10月的工作稿](https://github.com/sheyung21-crypto/llm-risk-behavior-study/blob/d4362bec8bf6c0668177d08a55dd0d738b4c48d0/paper/manuscript.md)或當時的模型回答時，請依[該版書目資料](https://github.com/sheyung21-crypto/llm-risk-behavior-study/blob/d4362bec8bf6c0668177d08a55dd0d738b4c48d0/CITATION.cff)註明題名及版本。
